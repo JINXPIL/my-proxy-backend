@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-29T14:41:43.585833",
+  "timestamp": "2026-12-29T23:12:42.765107",
   "github_mirror_clean": {
     "hysteria2": 1,
     "trojan": 6,
-    "vless": 86,
+    "vless": 87,
     "vmess": 1
   },
   "ru_sni_filtered": {
@@ -13,9 +13,9 @@
     "vmess": 0
   },
   "totals": {
-    "clean": 94,
+    "clean": 95,
     "ru_sni": 54,
-    "filter_rate": 57.45
+    "filter_rate": 56.84
   },
   "new_cf_added": 50
 }
